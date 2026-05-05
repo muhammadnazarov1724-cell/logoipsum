@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  font-family: sans-serif;
+}
+header {
+  display: flex;
+  width: 85%;
+  justify-content: space-between;
+  margin: auto;
+  margin-top: 50px;
+}
+.headaer2 {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  color: gray;
+}
+.btnstart {
+  background-color: #ff7143;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  padding: 15px 50px;
+}
+.main1 {
+  display: flex;
+  width: 85%;
+  margin: auto;
+  margin-top: 100px;
+  justify-content: space-between;
+  align-items: center;
+}
+.dpho {
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.nav {
+  display: flex;
+  height: 60px;
+  gap: 35px;
+}
+.main2 {
+  display: flex;
+  width: 85%;
+  margin: auto;
+  margin-top: 100px;
+  justify-content: space-between;
+  align-items: center;
+}
+.main3 {
+  display: flex;
+  width: 85%;
+  margin: auto;
+  margin-top: 200px;
+  justify-content: space-around;
+  align-items: center;
+}
+.dl {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.main4 {
+  display: flex;
+  width: 85%;
+  margin: auto;
+  margin-top: 200px;
+  justify-content: space-around;
+  align-items: center;
+}
+.card1 {
+  width: 300px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.main5 {
+  display: flex;
+  width: 85%;
+  margin: auto;
+  margin-top: 200px;
+  justify-content: space-between;
+  align-items: center;
+}
+.Get {
+  width: 85%;
+  margin: auto;
+  margin-top: 150px;
+  display: flex;
+  justify-content: space-between;
+}
+.buttono {
+  width: 330px;
+  background-color: #f7f7fb;
+  height: 63px;
+  border: none;
+  border-radius: 10px;
+  padding: 5px;
+}
+.btn1 {
+  background-color: #5454d4;
+  border: none;
+  padding: 20px;
+  width: 160px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  color: white;
+}
+.btn2 {
+  background-color: #f7f7fb;
+  border: none;
+  padding: 20px;
+  width: 160px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+footer {
+  width: 85%;
+  margin: auto;
+  margin-top: 150px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.price {
+  width: 330px;
+  height: 440px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 40px;
+  padding-top: 20px;
+  background-color: #f8f8f8;
+}
+.greyo {
+  font-size: 17px;
+  color: gray;
+}
+.btnp {
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 20px;
+  width: 80%;
+  color: #5454D4;
+}
+.pricep {
+  width: 360px;
+  height: 480px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 45px;
+  padding-top: 20px;
+  background-color: #ff7143;
+  position: relative;
+  top: -20px;
+}
+.wayto {
+  font-size: 16px;
+  color: white;
+}
+.btne {
+  border: none;
+  border-radius: 10px;
+  padding: 20px;
+  width: 80%;
+  background-color: #9F3919;
+  color: white;
+}
